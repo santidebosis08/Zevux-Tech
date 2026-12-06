@@ -1,13 +1,115 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>zevux-tech</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZEVUX Tech | Landing pages, tiendas y análisis de datos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,700;1,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+<div id="loader"><img src="/src/assets/logo.png" alt="ZEVUX Tech"><i><span></span></i></div>
+<div class="bar">Cotizá gratis por WhatsApp y recibí respuesta en el día. <a data-wa href="#">Escribinos ahora</a></div>
+<nav>
+  <a href="#top"><img src="/src/assets/logo.png" alt="ZEVUX Tech"></a>
+  <ul><li><a href="#hacemos">Servicios</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <a class="btn" data-wa href="#">Cotizar ahora</a>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <span class="tag cut">Desarrollo web y datos para negocios</span>
+    <h1><span><i>Más clientes</i></span><span><i>para tu negocio</i></span><span><i>desde internet.</i></span></h1>
+    <p class="lead">Creamos landing pages, tiendas online, páginas informativas y presentaciones, y analizamos tus datos para que vendas más. Contanos tu idea y te cotizamos sin costo.</p>
+    <div class="row"><a class="btn big" data-wa href="#"><svg class="i" style="stroke:#fff" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1121 12z"/></svg>Cotizar por WhatsApp</a><a class="btn ghost" href="#proyectos">Ver proyectos</a></div>
+    <div class="chips"><span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Respuesta en el día</span><span><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Cotización sin cargo</span><span><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>Diseño 100% a medida</span></div>
+    <form class="qf cut" id="qf"><b>¿Qué necesitás? Dejanos tus datos y te escribimos.</b><input name="n" placeholder="Tu nombre" required autocomplete="name"><select name="s" aria-label="Servicio"><option>Landing page</option><option>Tienda online</option><option>Página informativa</option><option>Presentación</option><option>Análisis de datos</option><option>Otro</option></select><button class="btn" type="submit">Enviar</button></form>
+  </div>
+  <div id="stage" aria-label="Notebook en 3D"></div>
+</header>
+
+<div class="band"><h3 class="hd">¿Tenés una idea? La convertimos en una web que vende.</h3><a class="btn" data-wa href="#">Hablar con un asesor</a></div>
+
+<section id="hacemos"><div class="wrap">
+  <h2 class="rv u">Lo que hacemos</h2>
+  <p class="sub rv u">Elegí un servicio y mirá qué incluye, para quién es y cómo cotizarlo.</p>
+  <div class="sv rv u"><div class="sv-list" id="svl" role="tablist" aria-label="Servicios"></div><div class="sv-p cut" id="svp" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2 class="rv u">Por qué elegir ZEVUX Tech</h2>
+  <p class="sub rv u">Trabajamos cerca tuyo y pensamos en tus resultados, no solo en el diseño.</p>
+  <div class="why rv u">
+    <div><h3>Diseño propio</h3><p>Cada proyecto se diseña desde cero con tu marca. Sin plantillas repetidas.</p></div>
+    <div><h3>Pensado para celular</h3><p>Tu web se ve y funciona bien en cualquier pantalla, porque ahí te buscan tus clientes.</p></div>
+    <div><h3>Contacto directo</h3><p>Botones a WhatsApp y formularios para que cada visita pueda convertirse en consulta.</p></div>
+    <div><h3>Trato personal</h3><p>Hablás con quien arma tu proyecto, sin intermediarios ni vueltas.</p></div>
+  </div>
+</div></section>
+
+<section id="proceso"><div class="wrap">
+  <h2 class="rv u">Cómo trabajamos</h2>
+  <p class="sub rv u">Un camino corto, con avances que podés ver.</p>
+  <div class="tl" data-tl><div class="fill"></div>
+    <div class="step"><div class="dot">1</div><h3>Charla inicial</h3><p>Nos contás qué necesitás y a quién querés llegar. Todo por WhatsApp, sin compromiso.</p></div>
+    <div class="step"><div class="dot">2</div><h3>Cotización</h3><p>Te pasamos precio y tiempos claros, sin letra chica.</p></div>
+    <div class="step"><div class="dot">3</div><h3>Diseño y desarrollo</h3><p>Armamos tu proyecto y te mostramos avances para ajustar a tiempo.</p></div>
+    <div class="step"><div class="dot">4</div><h3>Entrega y acompañamiento</h3><p>Publicamos todo y seguimos disponibles para cambios y mejoras.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="proyectos"><div class="wrap">
+  <h2 class="rv u">Nuestros proyectos</h2>
+  <p class="sub rv u">Trabajos reales hechos para clientes reales.</p>
+  <div class="proj" id="proj"></div>
+</div></section>
+
+<section id="nosotros"><div class="wrap about">
+  <div class="rv l"><h2>Sobre nosotros</h2><p>Somos ZEVUX Tech, un estudio de tecnología que ayuda a negocios a mostrarse mejor y vender más en internet. Combinamos diseño, desarrollo y análisis de datos en un mismo equipo.</p><p>Trabajamos con comercios, emprendedores y empresas que quieren una presencia digital clara y profesional, con un trato cercano de principio a fin.</p></div>
+  <div class="stats rv r"><div><b>5</b><span>servicios en un solo lugar</span></div><div><b>100%</b><span>diseño a medida, sin plantillas</span></div><div><b>WhatsApp</b><span>atención directa de principio a fin</span></div></div>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+  <h2 class="rv u">Preguntas frecuentes</h2>
+  <p class="sub rv u">Lo que más nos consultan antes de empezar.</p>
+  <div class="rv u">
+    <details><summary>¿Cuánto cuesta una página web?</summary><p>Depende de lo que necesites. Escribinos por WhatsApp, contanos tu idea y te pasamos una cotización sin cargo.</p></details>
+    <details><summary>¿Cuánto tarda el proyecto?</summary><p>Una landing page puede estar lista en pocos días. Tiendas y sistemas llevan más tiempo. Te damos un plazo claro en la cotización.</p></details>
+    <details><summary>¿Puedo modificar mi web después?</summary><p>Sí. Podemos dejarla para que edites contenidos vos mismo o encargarnos de los cambios.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>Se abona una seña para comenzar y el saldo al entregar. Los detalles se acuerdan en la cotización.</p></details>
+    <details><summary>¿Qué pasa con los cambios y las revisiones?</summary><p>Incluimos rondas de ajustes. Los cambios que superen lo acordado se cotizan aparte.</p></details>
+    <details><summary>¿Cómo cuidan mis datos?</summary><p>Tu información y la de tus clientes se usa solo para el proyecto y nunca se comparte con terceros.</p></details>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="wrap split">
+  <div class="rv l"><h2>Hablemos de tu proyecto</h2><p class="sub">Elegí el medio que prefieras. Te respondemos en el día.</p>
+    <div class="ct">
+      <a data-wa href="#"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1121 12z"/></svg><div><b>WhatsApp</b><span>La forma más rápida de cotizar</span></div></a>
+      <a id="mail" href="#"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><b>Email</b><span id="mailtxt"></span></div></a>
+    </div></div>
+  <form id="f" class="rv r">
+    <input name="n" placeholder="Tu nombre" required autocomplete="name">
+    <select name="s" aria-label="Servicio"><option>Landing page</option><option>Tienda online</option><option>Página informativa</option><option>Presentación</option><option>Análisis de datos</option><option>Otro</option></select>
+    <textarea name="m" placeholder="Contanos qué necesitás" required></textarea>
+    <button class="btn big" type="submit">Enviar por WhatsApp</button>
+    <p id="msg" role="status"></p>
+  </form>
+</div></section>
+
+<footer>
+  <div class="ft-in">
+    <div class="ft-brand"><img src="/src/assets/logo.png" alt="ZEVUX Tech"><p>Creamos landing pages, tiendas online, páginas informativas y presentaciones, y analizamos tus datos para que tu negocio crezca.</p><a class="btn" data-wa href="#">Cotizar ahora</a></div>
+    <div><h4>Servicios</h4><a href="#hacemos">Landing pages</a><a href="#hacemos">Tiendas online</a><a href="#hacemos">Páginas informativas</a><a href="#hacemos">Presentaciones</a><a href="#hacemos">Análisis de datos</a></div>
+    <div><h4>Empresa</h4><a href="#nosotros">Sobre nosotros</a><a href="#proceso">Cómo trabajamos</a><a href="#proyectos">Proyectos</a><a href="#faq">Preguntas frecuentes</a></div>
+    <div><h4>Contacto</h4><a data-wa href="#">WhatsApp</a><a id="fmail" href="#"></a><span>Respondemos en el día</span></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 ZEVUX Tech. Todos los derechos reservados.</span><a href="#top">Volver arriba</a></div>
+</footer>
+<a class="fab" data-wa href="#" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1121 12z"/></svg><span>Escribinos</span></a>
+
+<script type="module" src="/src/js/main.js"></script>
+
+</body>
 </html>
